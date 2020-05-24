@@ -1,7 +1,7 @@
 Catapult is a Fullstack clone of Kickstarter, which aims to help entrepreneurs raise money through crowdfunding.
 
 1) Hosting on Heroku (6/01/2020)
-2)New Account Creation, login, and guest/demo login
+2) New Account Creation, login, and guest/demo login
     a) Users can create an account and login with username and password
 3) Projects
     a) Users can select to start their own project/campaign

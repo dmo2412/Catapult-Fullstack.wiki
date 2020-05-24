@@ -1,0 +1,43 @@
+# Users
+
+| Column Name     | Data Type | Details                         
+|-----------------|-----------|---------------------------------
+| id              | integer   | not null, primary key           
+| username        | string    | not null, unique: true, indexed 
+| name            | string    | not null                        
+| email           | string    | not null, unique: true, indexed 
+| password_digest | string    | not null                        
+| session_token   | string    | not null, unique: true, indexed 
+| created_at      | datetime  | not null                        
+| updated_at      | datetime  | not null   
+
+
+# Projects
+
+| Column Name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| title        | string    | not null              |
+| category_id  | integer   | not null, indexed     |
+| creator_id   | integer   | not null, indexed     |
+| funding_goal | integer   |                       |
+| description  | string    |                       |
+| pledged      | integer   |                       |
+| created_at   | datetime  | not null              |
+| updated_at   | datetime  | not null              |
+
+
+# Categories
+
+| Column Name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| title        | string    | not null              |
+| category_id  | integer   | not null, indexed     |
+| creator_id   | integer   | not null, indexed     |
+| funding_goal | integer   |                       |
+| description  | string    |                       |
+| pledged      | integer   |                       |
+| created_at   | datetime  | not null              |
+| updated_at   | datetime  | not null              |                     
+

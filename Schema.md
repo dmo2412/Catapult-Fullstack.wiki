@@ -33,7 +33,6 @@
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
 | title        | string    | not null              |
-| category_id  | integer   | not null, indexed     |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |                     
 

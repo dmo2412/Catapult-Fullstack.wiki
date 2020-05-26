@@ -34,10 +34,6 @@
 | id           | integer   | not null, primary key |
 | title        | string    | not null              |
 | category_id  | integer   | not null, indexed     |
-| creator_id   | integer   | not null, indexed     |
-| funding_goal | integer   |                       |
-| description  | string    |                       |
-| pledged      | integer   |                       |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |                     
 

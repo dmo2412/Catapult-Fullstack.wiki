@@ -9,7 +9,8 @@
 | password_digest | string    | not null                        
 | session_token   | string    | not null, unique: true, indexed 
 | created_at      | datetime  | not null                        
-| updated_at      | datetime  | not null   
+| updated_at      | datetime  | not null 
+* id joins with projects and backings  
 
 
 # Projects
@@ -25,7 +26,9 @@
 | pledged      | integer   |                       |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
-
+* category_id joins with categories
+* id joins with backings
+* creator_id joins with users
 
 # Categories
 

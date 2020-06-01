@@ -18,5 +18,5 @@
 
 > Backings
 * Get /api/projects/:project_id/backings - Backings of project
-* Post /api/projects/:project_id/backings
+* Post /api/projects/:project_id/backings - back a project
 

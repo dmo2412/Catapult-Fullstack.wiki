@@ -2,26 +2,26 @@
   users: {
     1: {
       id: 1,
-      username: ,
-      name: ,
-      email: 
+      username: 'dmo2412' ,
+      name: 'Danny Morgan' ,
+      email: djmorgan2412@gmail.com
       }
     },
     projects: {
      1: {
       id: 1,
-      title: ,
-      category_id: ,
-      creator_id: ,
-      funding_goal: ,
-      description: ,
-      pledged: 
+      title: 'Pet Rock' ,
+      category_id: 1 ,
+      creator_id: 1,
+      funding_goal: 100000 ,
+      description: 'for all your pet rock needs' ,
+      pledged: 8000
       }
     },
     categories: {
      1: {
-      id: ,
-      title: 
+      id: 1 ,
+      title: Hardware
       }
     },
     ui: {
@@ -32,7 +32,7 @@
       signup: ["password must be at least 6 characters"]
     },
     session: {
-     currentUserId: ?
+     currentUserId: 1
     }
 }
 

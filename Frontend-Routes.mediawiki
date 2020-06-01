@@ -11,11 +11,13 @@
    * SessionForm
 * /user/:id
    *Profile
-* /project/new
+* /projects/new
    *projectForm
-* /project/project_id
+* /projects/project_id
    *ProjectContainer
-* /project/project_id/edit
+* /projects/project_id/edit
    * projectForm
 * /categories/category_id
    * categoryContainer
+* /projects/project_id/backings
+   * backingForm

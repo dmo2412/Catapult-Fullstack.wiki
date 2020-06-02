@@ -26,6 +26,8 @@
 | pledged      | integer   |                       |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
+| location     | string    | not null              |
+| close_date   | date      | not null              |
 * category_id joins with categories
 * id joins with backings
 * creator_id joins with users

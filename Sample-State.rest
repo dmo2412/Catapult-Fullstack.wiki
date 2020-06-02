@@ -17,7 +17,8 @@ Mockup:
       creator_id: 1,
       funding_goal: 100000 ,
       description: 'for all your pet rock needs' ,
-      pledged: 8000
+      pledged: 8000,
+      location: 'United States'
       }
     },
     categories: {

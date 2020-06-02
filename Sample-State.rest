@@ -4,7 +4,6 @@ Mockup:
   users: {
     1: {
       id: 1,
-      username: 'dmo2412' ,
       name: 'Danny Morgan' ,
       email: djmorgan2412@gmail.com
       }

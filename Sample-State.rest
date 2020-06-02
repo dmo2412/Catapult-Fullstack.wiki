@@ -1,3 +1,5 @@
+Mockup: 
+
 {entities: {
   users: {
     1: {
@@ -23,8 +25,8 @@
       id: 1 ,
       title: Hardware
       }
-    },
-    ui: {
+    }}
+    { ui: {
      loading: true/false.  ?
     },
     errors: {

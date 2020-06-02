@@ -2,8 +2,7 @@
 
 | Column Name     | Data Type | Details                         
 |-----------------|-----------|---------------------------------
-| id              | integer   | not null, primary key           
-| username        | string    | not null, unique: true, indexed 
+| id              | integer   | not null, primary key            
 | name            | string    | not null                        
 | email           | string    | not null, unique: true, indexed 
 | password_digest | string    | not null                        

@@ -1,4 +1,5 @@
 1) Hosting on Heroku (6/01/2020)
+
 2) New Account Creation, login, and guest/demo login (6/03/2020)
 * Users can create an account and login with username and password
 3) Categories(6/07/2020)

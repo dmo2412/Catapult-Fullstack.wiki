@@ -6,18 +6,15 @@ Catapult is a Fullstack clone of Kickstarter, which aims to help entrepreneurs r
 3) Projects (6/06/2020)
     a) Users can select to start their own project/campaign
     b) User selects the category of their project
-    c) User can enter description of their product
+    c) User can upload picture for their project
 4) Categories (6/13/2020)
     a) Users can see a list of categories to see a list of projects
     b) Users get a list of recommended products to view
     c) User gets a featured product 
-5) Backing Projects & Rewards (6/9/2020)
-    a) Users can see the dollar amount of the total goal and current pledged amount
-    b) User can select to back the project and choose from a list of rewards
-    c) User confirms pledge amount
-6) Search (6/11/2020)
-    a) Users can search for a specific product
-    b) A list of products appear based on the search
-7) Production README(6/14/2020)
+5) Splash Page
+    a) Display all projects 
+    b) Display a list of all categories to view all projects based on category
+    c) Header and footer navbars to navigate throughout the website
+6) Production README(6/14/2020)
 
 
